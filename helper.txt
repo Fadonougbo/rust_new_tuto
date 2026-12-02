@@ -1,3 +1,11 @@
 Reviens sur ceci:     dbg!(String::from("abc").chars());
 
 -----------------------
+
+200".parse().is_err()
+
+200".parse().is_ok()
+
+text.chars().next().is_none()
+
+text.chars().next().is_some()
