@@ -9,3 +9,14 @@ Reviens sur ceci:     dbg!(String::from("abc").chars());
 text.chars().next().is_none()
 
 text.chars().next().is_some()
+
+
+---------------------------
+
+cargo run -- doe text1.txt -i
+
+let args:Vec<String>=env::args().collect();
+
+vector.len permet d'avoir la taille d'un vecteur
+
+----------
