@@ -20,3 +20,28 @@ let args:Vec<String>=env::args().collect();
 vector.len permet d'avoir la taille d'un vecteur
 
 ----------
+
+sur certain element la methode .collect() permet de router un vector
+
+----------------
+Un itérateur, c'est n'importe quel type qui implémente le trait Iterator
+
+Si un element renvoie un iterateur on peux utiliser plusieur methode comme .
+
+On peux transformer un element en iterateur avec les methode comme : inter() , into_iter(), iter_mut() (Si l'element qu'on veux transforme est mutable)
+
+
+let  arr=[2,3,8];
+
+
+.next() => Some(2) .Some(3) //renvoie none si il ne trouve rien
+.len() => donne la tail
+.nth(2)=>
+.collect() => renvoie un vec
+.arr.iter().eq([2,3,8].iter()) //comparer les iterator // On n'a aussi  
+
+.for_each()
+
+.map()
+
+- Généralement un iterateur possede forcement les methode next() ou collect

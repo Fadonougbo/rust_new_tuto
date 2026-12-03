@@ -3,6 +3,14 @@ use std::{collections::HashMap, env, fs::File, io::Read};
 fn main() {
 
      let args:Vec<String>=env::args().collect();
+
+     let mut x=env::args();
+
+     let  arr=[2,3,8];
+
+     let yy=arr.iter().map(|val:&i32|{val*2});
+
+     // dbg!(yy);
      
      let mut case_insensitive:bool=false;
 
@@ -31,8 +39,9 @@ fn main() {
           if key >1 && key < limit {
                files.push(arg);
           }
-          
+
      }
+     
 
      //JE met chaque contenu des fichiers dans le map prefixer par le nom du fichier
      let mut file_contents:HashMap<&str,String>=HashMap::new();
