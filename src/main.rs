@@ -10,6 +10,11 @@ fn main() {
 
      let yy=arr.iter().map(|val:&i32|{val*2});
 
+
+     for el in  env::args() {
+         dbg!(el);
+     }
+
      // dbg!(yy);
      
      let mut case_insensitive:bool=false;
@@ -48,6 +53,8 @@ fn main() {
 
      //Pour chaque file name je recupere le contenu du fichier
      for file_name in files {
+
+        
           
           let _=match File::open(file_name) {
 
