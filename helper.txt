@@ -4,32 +4,6 @@ Reviens plus tard dur la video "try_operator (vid 47)"
 
 -----------------------
 
-    let file_open=File::open("text1.txt");
-
-
-
-     if let Ok(file)=file_open {
-          let mut reader=BufReader::new(file); Met chaque ligne dans le tableau iterable
-          let mut container=String::new();
-
-          let l1=reader.lines().next();
-          //
-
-
-          dbg!(l1);
-     }
-
----------------------------
-
-let mut container=String::new();
-
-
-container.push('f'); //"Joute un caractere"
-
-container.push_str("string"); <//Ajoute une string
-
------------------------------
-
 use std::f32::consts::PI
 
 La constant PI donne la valeur de PI
@@ -39,4 +13,20 @@ let vec=Vec::from([Value::float(PI)]);
 
 ---------------------------------
 
-Continu avec ep 52 PI
+l'utilisation des reference signifie je ne veux pas prendre ta valeur je veux juste l'emprunter (barrow en rust)
+
+-----------------------------------
+
+for val in 1..6 {
+     println!("{val}");
+}
+
+
+-----------------------------------
+
+
+    let mut x:HashMap<&str, i32>= HashMap::from([]);
+     x.insert("doe", 10);
+   let y= x.entry("doe").or_insert(39); //Renvoie la valeur 10 sinon creer la clé avec la valeur 39
+
+//    let u=x.contains_key("doe");

@@ -10,7 +10,16 @@ enum Value {
 fn main() {
 
 
-     let vec=Vec::from([Value::float(PI)]);
+
+    let mut x:HashMap<&str, i32>= HashMap::from([]);
+    x.insert("doe", 10);
+    let y= x.entry("doe").or_insert(39); //Renvoie la valeur 10 sinon creer la clé avec la valeur 39
+
+//    let u=x.contains_key("doe");
+
+   dbg!(y);
+
+     // dbg!(&name.);
 
      
      // let args:Vec<String>=env::args().collect();
