@@ -17,16 +17,31 @@ l'utilisation des reference signifie je ne veux pas prendre ta valeur je veux ju
 
 -----------------------------------
 
-for val in 1..6 {
-     println!("{val}");
-}
+ let last_value=map.get(&sentence.to_lowercase()); //Prend une réference vers un element c'est pour ça qu'on peut utiliser directement "" car "" est de type &str
+
+ -----------------------------------
+
+  let mut u=8;
 
 
------------------------------------
+          let y=&mut u ;
+
+          let z= *y + 9;
+
+          dbg!(z,y); // 17 // 8
 
 
-    let mut x:HashMap<&str, i32>= HashMap::from([]);
-     x.insert("doe", 10);
-   let y= x.entry("doe").or_insert(39); //Renvoie la valeur 10 sinon creer la clé avec la valeur 39
+------------------------------------
 
-//    let u=x.contains_key("doe");
+let  u=8;
+
+          let y=&u ;
+
+          let z= y + 9;
+
+          dbg!(z,y);
+
+------------------------------------
+Pour lire une référence vers un nombre dans un calcul (+, -, *, /), l'étoile est facultative.
+Pour modifier la valeur pointée (=, +=, -=…), l'étoile est obligatoire.
+Pour comparer (==, <…), les deux côtés doivent être du même genre : soit deux valeurs (*y == 8), soit deux références (y == &8).

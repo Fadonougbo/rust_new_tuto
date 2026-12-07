@@ -1,23 +1,63 @@
 use std::{collections::HashMap, env, f32::consts::PI, fs::File, io::{BufRead, BufReader, Read}};
 
 
-#[derive(Debug)]
-enum Value {
-     float(f32),
-     integer(i32)
-}
+
 
 fn main() {
 
 
 
-    let mut x:HashMap<&str, i32>= HashMap::from([]);
-    x.insert("doe", 10);
-    let y= x.entry("doe").or_insert(39); //Renvoie la valeur 10 sinon creer la clé avec la valeur 39
+    let mut map:HashMap<String,i32>=HashMap::new();
 
-//    let u=x.contains_key("doe");
+    let  sentences:String=String::from("l'utilisation des reference signifie je ne veux pas prendre ta valeur je veux juste l'emprunter");
 
-   dbg!(y);
+
+    for sentence in sentences.split_whitespace() {
+
+        let count=map.entry(sentence.to_lowercase()).or_insert(0);
+
+          *count +=1;
+
+
+          let mut u=8;
+
+          let y=&mut u ;
+
+
+          // let z= y + 9;
+
+          *y += 20;
+
+          dbg!(y);
+
+          // let key=sentence.to_lowercase();
+
+          // let key_existe=map.contains_key(&key);
+
+          // if  key_existe {
+
+          //      let value=map.get(&key).unwrap();
+
+          //      map.insert(key, value+1);
+
+          // }else {
+          //      map.entry(key).or_insert(1);
+          // }
+
+
+          // let value=map.get(&key).unwrap_or(&0);
+
+          //  map.insert(key, value+1);
+
+
+          // let count=
+
+          // *count +=1;
+
+    }
+
+          //   dbg!(map);
+
 
      // dbg!(&name.);
 
