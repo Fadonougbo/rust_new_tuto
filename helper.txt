@@ -3,45 +3,31 @@ Reviens sur ceci:     dbg!(String::from("abc").chars());
 Reviens plus tard dur la video "try_operator (vid 47)"
 
 -----------------------
+continu avec vid 57 HashSet
 
-use std::f32::consts::PI
+-------------------
+    let mut map:HashSet<i32>=HashSet::from([20,9,80,6,6]);
 
-La constant PI donne la valeur de PI
+    dbg!(map.contains(&6));
 
-let vec=Vec::from([Value::float(PI)]);
+    dbg!(map2.keys()); //Renvoie un iterator
 
+    dbg!(map2.values()); //Renvoie un iterator
 
----------------------------------
+--------------------------
 
-l'utilisation des reference signifie je ne veux pas prendre ta valeur je veux juste l'emprunter (barrow en rust)
+Pour le hashSet et le hashMap nous avont les methode suivant:
 
------------------------------------
+.clear() //Pour vider
 
- let last_value=map.get(&sentence.to_lowercase()); //Prend une réference vers un element c'est pour ça qu'on peut utiliser directement "" car "" est de type &str
+.is_empty() //Pour verifier si c'est vide
 
- -----------------------------------
+.remove(&key) //Pour supprimer un element
 
-  let mut u=8;
+.len() // pour avoir la taille
 
+.map.extend([16,19,99]) // Ajoute ces element au element existant 
 
-          let y=&mut u ;
+Uniquement set
 
-          let z= *y + 9;
-
-          dbg!(z,y); // 17 // 8
-
-
-------------------------------------
-
-let  u=8;
-
-          let y=&u ;
-
-          let z= y + 9;
-
-          dbg!(z,y);
-
-------------------------------------
-Pour lire une référence vers un nombre dans un calcul (+, -, *, /), l'étoile est facultative.
-Pour modifier la valeur pointée (=, +=, -=…), l'étoile est obligatoire.
-Pour comparer (==, <…), les deux côtés doivent être du même genre : soit deux valeurs (*y == 8), soit deux références (y == &8).
+map.union(&map3).collect() // Concataine deux maps
