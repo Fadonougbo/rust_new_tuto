@@ -3,31 +3,9 @@ Reviens sur ceci:     dbg!(String::from("abc").chars());
 Reviens plus tard dur la video "try_operator (vid 47)"
 
 -----------------------
-continu avec vid 57 HashSet
+continu avec vid lib
 
 -------------------
-    let mut map:HashSet<i32>=HashSet::from([20,9,80,6,6]);
 
-    dbg!(map.contains(&6));
+Essai de compiler ton code n programe suit l'exemple claud et test
 
-    dbg!(map2.keys()); //Renvoie un iterator
-
-    dbg!(map2.values()); //Renvoie un iterator
-
---------------------------
-
-Pour le hashSet et le hashMap nous avont les methode suivant:
-
-.clear() //Pour vider
-
-.is_empty() //Pour verifier si c'est vide
-
-.remove(&key) //Pour supprimer un element
-
-.len() // pour avoir la taille
-
-.map.extend([16,19,99]) // Ajoute ces element au element existant 
-
-Uniquement set
-
-map.union(&map3).collect() // Concataine deux maps
