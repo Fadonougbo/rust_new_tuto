@@ -1,4 +1,3 @@
-Reviens sur ceci:     dbg!(String::from("abc").chars());
 
 Reviens plus tard dur la video "try_operator (vid 47)"
 
@@ -7,5 +6,10 @@ continu avec vid lib
 
 -------------------
 
-Essai de compiler ton code n programe suit l'exemple claud et test
+----------------------------
+pub mod user;
+pub mod search;
+
+pub use user::User;       // permet rust_new_tuto::User
+pub use search::search;   // permet rust_new_tuto::search
 
